@@ -1,0 +1,35 @@
+@use "variables" as *;
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin transition($props: all, $time: 0.3s, $ease: ease-in-out) {
+    transition: $props $time $ease;
+}
+
+// Responsive
+@mixin mobile {
+    @media (max-width: $bp-mobile) {
+        @content;
+    }
+}
+
+@mixin pc {
+    @media (min-width: 768px) {
+        @content;
+    }
+}
+
+@function fluid-size($min, $max, $min-vw, $max-vw) {
+    $slope: (
+        $max - $min) / ($max-vw - $min-vw) * 100;
+    $intercept: $min - ($slope * $min-vw / 100
+    );
+
+@return clamp(#{$min},
+    calc(#{$intercept} + #{$slope}vw),
+    #{$max});
+}
