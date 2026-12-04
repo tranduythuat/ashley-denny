@@ -50,6 +50,27 @@
     if (!audio || !icon || !btn) return;
     // if (!audio || !icon || !btn || !label) return;
 
+    function setSongForLanguage(lang, resumePlayback) {
+      const source = audio.getAttribute(`data-src-${lang}`);
+      if (!source || audio.getAttribute("src") === source) return;
+
+      audio.pause();
+      audio.setAttribute("src", source);
+      audio.load();
+
+      if (resumePlayback) {
+        audio.play().catch((err) => {
+          console.log("Playback after language change was blocked:", err);
+        });
+      }
+    }
+
+    // Match the initial track to the language selected from the URL or picker.
+    setSongForLanguage(document.documentElement.lang || "vi", false);
+    document.addEventListener("langchange", (event) => {
+      setSongForLanguage(event.detail.lang, !audio.paused);
+    });
+
     // 👉 GSAP timeline cho label
     const tl = gsap.timeline({ paused: true });
 
