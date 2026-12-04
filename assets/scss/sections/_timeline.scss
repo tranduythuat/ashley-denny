@@ -28,68 +28,11 @@
             width: 90%;
             margin: 10% 0 15%;
 
-            .schedule-item.horizontal {
+            .schedule-item {
                 display: flex;
-                justify-content: center;
-                margin-bottom: 5%;
+                margin: auto;
+                margin-bottom: 10%;
 
-                .schedule-date {
-                    .date-number {
-                        font-family: $font-gothamBold;
-                        font-size: 24px;
-                    }
-
-                    .date-desc {
-                        font-size: 12px;
-                    }
-                }
-
-                .schedule-divider {
-                    width: 20%;
-                    @include flex-center;
-
-                    span {
-                        margin-top: 10%;
-                        display: inline-block;
-                        width: 80%;
-                        border-top: 1px dashed black
-                    }
-                }
-
-                .schedule-content {
-                    display: flex;
-                    gap: 2%;
-                    width: 45%;
-
-                    .event-icon {
-                        @include flex-center;
-
-                        img {
-                            max-width: 50px;
-                        }
-                    }
-
-                    .event-info {
-                        display: flex;
-                        flex-direction: column;
-                        justify-content: center;
-                        text-align: left;
-
-                        h3 {
-                            font-family: $font-gothamBold;
-                            font-size: 23px;
-                        }
-
-                        p {
-                            font-style: italic;
-                        }
-                    }
-
-                }
-            }
-
-            .schedule-item.timeline {
-                display: flex;
 
                 .big-date {
                     width: 30%;
@@ -102,84 +45,88 @@
                     }
 
                     .month {
-                        font-size: 22px;
+                        font-family: $font-gothamBold;
+                        text-transform: uppercase;
+                        font-size: 24px;
                         line-height: 1;
+                    }
+
+                    .year {
+                        font-size: $font-gothamLight;
+                        line-height: 1;
+                        font-style: italic;
+                        font-size: 28px;
                     }
                 }
 
-                .timeline {
+                .timeline-detail {
                     width: 70%;
                     position: relative;
 
-                    .line {
-                        display: inline-block;
-                        position: absolute;
-                        top: 48%;
-                        left: 11%;
-                        width: 37%;
-                        border-bottom: 1px dashed black;
-                        transform: rotate(90deg);
-
-                        &::after {
-                            content: "";
-                            display: block;
-                            position: absolute;
-                            top: 0;
-                            left: 0;
-                            width: 10px;
-                            transform: translate(-50%, -50%);
-                            aspect-ratio: 1;
-                            border-radius: 50%;
-                            background-color: black;
-                        }
-
-                        &::before {
-                            content: "";
-                            display: block;
-                            position: absolute;
-                            top: 0;
-                            right: 0;
-                            width: 10px;
-                            transform: translate(50%, -50%);
-                            aspect-ratio: 1;
-                            border-radius: 50%;
-                            background-color: black;
-                        }
-
-                        &.line2 {
-                            top: 49%;
-                            width: 30%;
-                            left: 15%;
-                        }
-                    }
-
-                    .timeline-row {
+                    .event-row {
                         display: flex;
                         width: 100%;
                         display: flex;
                         justify-content: space-between;
+                        align-items: center;
+                        margin-bottom: 5%;
 
-                        .timeline-time {
+                        .time {
                             width: 25%;
-                            @include flex-center;
+                            height: 110px;
+                            display: flex;
                             flex-direction: column;
+                            justify-content: space-between;
 
-                            .time {
+                            .hour {
                                 font-family: $font-gothamBold;
                                 font-size: 18px;
+                                flex: 0 0 auto;
+                                padding: 8% 0%;
                             }
 
-                            .label {
-                                font-size: 12px;
+                            .line {
+                                display: block;
+                                flex: 1;
+                                align-self: center;
+                                border-left: 1px dashed black;
+                                position: relative;
+
+                                &::after {
+                                    content: "";
+                                    display: block;
+                                    position: absolute;
+                                    top: 0;
+                                    left: 50%;
+                                    width: 8px;
+                                    transform: translate(-50%, -50%);
+                                    aspect-ratio: 1;
+                                    border-radius: 50%;
+                                    background-color: black;
+                                }
+
+                                &::before {
+                                    content: "";
+                                    display: block;
+                                    position: absolute;
+                                    bottom: 0;
+                                    left: 50%;
+                                    width: 8px;
+                                    transform: translate(-50%, 50%);
+                                    aspect-ratio: 1;
+                                    border-radius: 50%;
+                                    background-color: black;
+                                }
+
                             }
+
                         }
 
-                        .timeline-content {
-                            width: 70%;
+                        .description {
+                            width: 75%;
                             text-align: left;
-                            padding-left: 10%;
-                            padding-bottom: 5%;
-                            padding-top: 5%;
+                            padding-left: 5%;
+                            margin-bottom: auto;
 
                             h3 {
                                 font-family: $font-gothamBold;
@@ -192,10 +139,6 @@
                             }
                         }
                     }
-                }
-
-                &.date-01-07 {
-                    margin-bottom: 5%;
                 }
             }
 
@@ -230,65 +173,44 @@
             }
 
             .timeline-items {
-                .schedule-item.horizontal {
-                    .schedule-date {
-                        .date-number {
-                            font-size: calc((24 / 500) * 100vw);
-                        }
 
-                        .date-desc {
-                            font-size: calc((12 / 500) * 100vw);
-                        }
-                    }
-
-                    .schedule-content {
-                        .event-icon {
-                            img {
-                                max-width: calc((50 / 500) * 100vw);
-                            }
-                        }
-
-                        .event-info {
-                            h3 {
-                                font-size: calc((23 / 500) * 100vw);
-                            }
-                        }
-
-                    }
-                }
-
-                .schedule-item.timeline {
+                .schedule-item {
                     .big-date {
                         .day {
                             font-size: calc((74 / 500) * 100vw);
                         }
 
                         .month {
-                            font-size: calc((22 / 500) * 100vw);
+                            font-size: calc((24 / 500) * 100vw);
+                        }
+
+                        .year {
+                            font-size: calc((28 / 500) * 100vw);
                         }
                     }
 
-                    .timeline {
-                        .line {
+                    .timeline-detail {
+                        .event-row {
+                            .time {
+                                height: calc((110 / 500) * 100vw);
 
-                            &::after,
-                            &::before {
-                                width: calc((10 / 500) * 100vw);
-                            }
-                        }
-
-                        .timeline-row {
-                            .timeline-time {
-                                .time {
+                                .hour {
                                     font-size: calc((18 / 500) * 100vw);
                                 }
 
-                                .label {
-                                    font-size: calc((12 / 500) * 100vw);
+                                .line {
+                                    &::after {
+                                        width: calc((8 / 500) * 100vw);
+                                    }
+
+                                    &::before {
+                                        width: calc((8 / 500) * 100vw);
+                                    }
+
                                 }
                             }
 
-                            .timeline-content {
+                            .description {
                                 h3 {
                                     font-size: calc((20 / 500) * 100vw);
                                 }
@@ -314,93 +236,69 @@
     @include pc {
         .content {
             aspect-ratio: auto;
-            padding-bottom: 90px;
+            padding-bottom: 10%;
 
             .title {
                 font-size: 64px;
                 line-height: 1.1;
-                margin-top: 80px;
+                margin-top: 10%;
             }
 
             .timeline-items {
-                width: 90%;
-                margin: 60px 0 0;
+                width: 95%;
+                margin: 5% 0 0;
                 display: grid;
                 grid-template-columns: repeat(2, 1fr);
-                column-gap: 5%;
-                align-items: start;
+                column-gap: 2%;
 
-                .schedule-item.horizontal {
-                    grid-column: 1 / -1;
-                    justify-self: center;
-                    width: 100%;
-                    @include flex-center;
-
-                    .schedule-date {
-                        .date-number {
-                            font-size: 28px;
-                        }
-
-                        .date-desc {
-                            font-size: 14px;
-                        }
-                    }
-
-                    .schedule-content {
-                        .event-icon img {
-                            max-width: 60px;
-                        }
-
-                        .event-info h3 {
-                            font-size: 27px;
-                        }
-                    }
-                }
-
-                .schedule-item.timeline {
-                    margin-bottom: 0;
-
-                    &.date-01-07 {
-                        margin-bottom: 0;
-                    }
+                .schedule-item {
+                    margin: auto;
 
                     .big-date {
+                        width: 35%;
+
                         .day {
-                            font-size: 88px;
+                            font-size: fluid-size(74px, 100px, 768px, 1250px);
                         }
 
                         .month {
-                            font-size: 26px;
+                            font-size: fluid-size(22px, 28px, 768px, 1250px);
+                        }
+
+                        .year {
+                            font-size: fluid-size(28px, 36px, 768px, 1250px);
                         }
                     }
 
-                    .timeline {
-                        .line {
+                    .timeline-detail {
+                        .event-row {
+                            .time {
+                                height: fluid-size(110px, 160px, 768px, 1250px);
 
-                            &::after,
-                            &::before {
-                                width: 12px;
-                            }
-                        }
-
-                        .timeline-row {
-                            .timeline-time {
-                                .time {
-                                    font-size: 22px;
+                                .hour {
+                                    font-size: fluid-size(18px, 22px, 768px, 1250px);
                                 }
 
-                                .label {
-                                    font-size: 14px;
+                                .line {
+                                    &::after {
+                                        width: fluid-size(8px, 10px, 768px, 1250px);
+                                    }
+
+                                    &::before {
+                                        width: fluid-size(8px, 10px, 768px, 1250px);
+                                    }
                                 }
                             }
 
-                            .timeline-content {
+                            .description {
+                                margin-top: 2%;
+
                                 h3 {
-                                    font-size: 24px;
+                                    font-size: fluid-size(20px, 30px, 768px, 1250px);
                                 }
 
                                 p {
-                                    font-size: 14px;
+                                    font-size: fluid-size(12px, 18px, 768px, 1250px);
                                 }
                             }
                         }
@@ -408,9 +306,9 @@
                 }
 
                 .map-btn {
-                    font-size: 13px;
-                    max-width: 96px;
-                    border-radius: 6px;
+                    font-size: fluid-size(11px, 18px, 768px, 1250px);
+                    max-width: fluid-size(80px, 126px, 768px, 1250px);
+                    border-radius: fluid-size(5px, 8px, 768px, 1250px);
                 }
             }
         }
@@ -432,13 +330,13 @@
             width: 100%;
 
             &.gallery-1 {
-                background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/linh-thien/08.jpg') no-repeat 100% 68% / 100%;
+                background: url('') no-repeat 100% 68% / 100%;
                 max-width: 308px;
                 background-color: #b4b3a8ff;
             }
 
             &.gallery-2 {
-                background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/linh-thien/09.jpg') no-repeat center / cover;
+                background: url('') no-repeat center / cover;
                 max-width: 182px;
                 background-color: #b4b3a8ff;
             }
@@ -452,6 +350,18 @@
 
                 &.gallery-2 {
                     max-width: calc((182 / 500) * 100vw);
+                }
+            }
+        }
+
+        @include pc {
+            .gallery {
+                &.gallery-1 {
+                    max-width: 61.6%;
+                }
+
+                &.gallery-2 {
+                    max-width: 36.4%;
                 }
             }
         }

@@ -1,0 +1,136 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.timeline2 {
+    width: 100%;
+
+    .content {
+        width: 100%;
+        @include flex-center;
+        flex-direction: column;
+        padding: 10% 0;
+        position: relative;
+        color: $title-color;
+        font-family: $font-gotham;
+
+        .title {
+            color: $title-color;
+            font-family: $font-PinyonScript;
+            font-size: 38px;
+            margin-bottom: 10%;
+        }
+
+        .tree {
+            max-width: 100px;
+            width: 100%;
+
+            .row {
+                width: 100%;
+                display: flex;
+                aspect-ratio: 10 / 7;
+
+                .col {
+                    flex: 1;
+                    // border: 1px solid black;
+                }
+            }
+        }
+
+        .event {
+            position: absolute;
+            @include flex-center;
+            flex-direction: column;
+
+
+            .icon {
+                width: 100%;
+                max-width: 40px;
+                aspect-ratio: 1;
+                @include flex-center;
+
+                img {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+
+            .time,
+            .label {
+                font-size: 12px;
+            }
+
+            &.gate {
+                left: 27%;
+                top: 41%;
+            }
+
+            &.rings {
+                left: 61%;
+                top: 61%;
+
+                .icon {
+                    aspect-ratio: 10 / 7;
+                    max-width: 50px;
+                }
+            }
+        }
+
+        @media (max-width: 500px) {
+            .title {
+                font-size: calc((38 / 500) * 100vw);
+            }
+
+            .tree {
+                max-width: calc((100 / 500) * 100vw);
+            }
+
+            .event {
+                .icon {
+                    max-width: calc((40 / 500) * 100vw);
+                }
+
+                .time,
+                .label {
+                    font-size: calc((12 / 500) * 100vw);
+                }
+
+                &.rings {
+                    .icon {
+                        max-width: calc((50 / 500) * 100vw);
+                    }
+                }
+            }
+        }
+
+    }
+
+    @include pc {
+        .content {
+            .title {
+                font-size: fluid-size(50px, 64px, 768px, 1250px);
+                // margin-top: 20px;
+            }
+
+            .tree {
+                max-width: fluid-size(130px, 200px, 768px, 1250px);
+            }
+
+            .event {
+                .icon {
+                    max-width: fluid-size(70px, 100px, 768px, 1250px);
+                }
+
+                .time,
+                .label {
+                    font-size: fluid-size(20px, 28px, 768px, 1250px);
+                }
+
+                &.rings {
+                    .icon {
+                        max-width: fluid-size(80px, 110px, 768px, 1250px);
+                    }
+                }
+            }
+        }
+    }
+}

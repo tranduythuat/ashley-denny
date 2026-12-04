@@ -3,26 +3,32 @@
 
 .upload {
     width: 100%;
+    margin-top: 5%;
+
     .content {
         padding: 10% 0;
         width: 100%;
         aspect-ratio: 500 / 625;
-        background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/tram-thinh/upload_bg.webp') no-repeat center / cover;
+        background: url('') no-repeat center / cover;
+        background-color: rgb(47, 40, 22);
         perspective: 1000px;
         color: $secondary-color;
         position: relative;
         padding-top: 70%;
 
         .hero-img {
+            max-width: 254px;
             position: absolute;
             top: -10%;
             left: 50%;
             transform: translateX(-50%);
-            img {
-                max-width: 254px;
-            }
+            aspect-ratio: 5 / 7;
+            background-color: rgb(226, 223, 215);
+            width: 100%;
+
+            img {}
         }
-        
+
         .title {
             font-family: $font-PinyonScript;
             font-size: 42px;
@@ -32,20 +38,24 @@
 
         .divider {
             margin-bottom: 5%;
+
             img {
                 max-width: 10px;
             }
         }
+
         .subtext {
             font-size: 13px;
             font-family: $font-gotham;
             margin-bottom: 5%;
             text-transform: uppercase;
             line-height: 1.8;
+
             .bold {
                 font-family: $font-gothamBold;
             }
         }
+
         .upload-btn {
             font-family: $font-gothamBold;
             display: block;
@@ -64,6 +74,7 @@
             margin: 0 auto;
             margin-bottom: 10%;
         }
+
         .small-note {
             font-family: $font-ICIELBCOLDSTYLE;
             font-size: 14px;
@@ -73,24 +84,61 @@
     @media (max-width: 500px) {
         .content {
             .hero-img {
-                img {
-                    max-width: calc((254 / 500) * 100vw);
-                }
+                max-width: calc((254 / 500) * 100vw);
+
+                img {}
             }
 
             .title {
                 font-size: calc((42 / 500) * 100vw);
             }
+
             .divider {
                 img {
                     max-width: calc((10 / 500) * 100vw);
                 }
             }
+
             .subtext {
                 font-size: calc((13 / 500) * 100vw);
             }
+
             .upload-btn {
                 font-size: calc((12 / 500) * 100vw);
+            }
+        }
+    }
+
+    @include pc {
+        margin-top: 10%;
+
+        .content {
+            aspect-ratio: auto;
+            // min-height: 100vh;
+            padding-top: 60%;
+
+            .hero-img {
+                max-width: fluid-size(354px, 554px, 768px, 1250px);
+
+                img {}
+            }
+
+            .title {
+                font-size: fluid-size(42px, 60px, 768px, 1250px);
+            }
+
+            .divider {
+                img {
+                    max-width: fluid-size(10px, 20px, 768px, 1250px);
+                }
+            }
+
+            .subtext {
+                font-size: fluid-size(13px, 18px, 768px, 1250px);
+            }
+
+            .upload-btn {
+                font-size: fluid-size(12px, 16px, 768px, 1250px);
             }
         }
     }

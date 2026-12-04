@@ -3,17 +3,17 @@
 
 .end {
     width: 100%;
+
     .content {
         width: 100%;
         aspect-ratio: 500 / 751;
-        background: linear-gradient(
-            to bottom,
-            $secondary-color,
-            rgba(0, 0, 0, 0),
-            rgba(0, 0, 0, 0)
-        ),url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/linh-thien/07.jpg') no-repeat center / cover;
+        background: linear-gradient(to bottom,
+                $secondary-color,
+                rgba(0, 0, 0, 0),
+                rgba(0, 0, 0, 0)), url('') no-repeat center / cover;
         background-repeat: no-repeat;
         background-size: contain;
+        background-color: rgb(46, 46, 46);
         background-position: bottom;
         font-family: $font-gotham;
         color: $text-color-01;
@@ -26,18 +26,36 @@
             text-align: justify;
             padding: 0% 15%;
             line-height: 1.5;
+            text-transform: uppercase;
         }
 
         .end-text {
             font-size: 12px;
             margin-top: 3%;
+            text-transform: uppercase;
         }
     }
 
     @media (max-width: 500px) {
         .content {
-            .text-main, .end-text {
+
+            .text-main,
+            .end-text {
                 font-size: calc((12 / 500) * 100vw);
+            }
+        }
+    }
+
+    @include pc {
+        .content {
+
+            .text-main {
+                font-size: fluid-size(14px, 18px, 768px, 1250px);
+            }
+
+            .end-text {
+                font-size: fluid-size(18px, 24px, 768px, 1250px);
+                letter-spacing: 2px;
             }
         }
     }

@@ -8,7 +8,7 @@
     .content {
         width: 100%;
         aspect-ratio: 500 / 891;
-        background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/linh-thien/letter.webp');
+        background: url('../../assets/images/couple/letter.jpg');
         background-position: center;
         background-repeat: no-repeat;
         background-size: cover;
@@ -40,7 +40,7 @@
             margin-top: 5%;
             text-align: center;
         }
-        
+
         .subtext {
             font-family: $font-HLTJaneAusten;
             font-size: 21px;
@@ -50,13 +50,14 @@
 
     @media (max-width: 500px) {
         .content {
-            .subtext  {
+            .subtext {
                 font-size: calc((21 / 500) * 100vw);
             }
 
             .invite-text {
                 font-size: calc((12 / 500) * 100vw);
             }
+
             .guest-name {
                 font-size: calc((32 / 500) * 100vw);
             }

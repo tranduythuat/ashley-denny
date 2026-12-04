@@ -3,6 +3,7 @@
 
 .rsvp {
     width: 100%;
+
     .content {
         width: 100%;
         aspect-ratio: 500 / 720;
@@ -13,10 +14,11 @@
         background-color: #f1ece8ff;
         color: $text-color-01;
         padding-top: 15%;
-        padding-bottom: 10%;
+        // padding-bottom: 10%;
 
         .divider {
             margin: 5%;
+
             img {
                 max-width: 10px;
                 width: 100%;
@@ -60,7 +62,8 @@
                 gap: 8%;
                 margin-bottom: 2%;
 
-                .radio-wrapper, .checkbox-wrapper {
+                .radio-wrapper,
+                .checkbox-wrapper {
                     position: relative;
                     height: 32px;
                 }
@@ -71,8 +74,8 @@
                     opacity: 0;
                     cursor: pointer;
                 }
-                    
-                .checkbox-wrapper input[type="checkbox"]:checked + .radio-label {
+
+                .checkbox-wrapper input[type="checkbox"]:checked+.radio-label {
                     background-color: $active-color;
                     color: #fff;
                     border-color: none;
@@ -292,6 +295,7 @@
                 }
 
                 .form-group {
+
                     input[type="text"],
                     input[type="number"],
                     textarea,
@@ -320,6 +324,100 @@
 
                 .submit-btn {
                     font-size: calc((14.7 / 500) * 100vw);
+                }
+            }
+        }
+    }
+
+    /* PC: form căn giữa, rộng tối đa 720px */
+    @include pc {
+        .content {
+            aspect-ratio: auto;
+            padding-top: 100px;
+            padding-bottom: 90px;
+
+            .divider {
+                margin: 20px;
+
+                img {
+                    max-width: 14px;
+                }
+            }
+
+            .rsvp-form {
+                max-width: 720px;
+                margin: 0 auto;
+                padding: 0 24px;
+
+                .header {
+                    .title {
+                        font-size: 60px;
+                        margin-bottom: 20px;
+                    }
+
+                    .subtitle {
+                        font-size: 16px;
+                        margin-bottom: 20px;
+                    }
+                }
+
+                hr {
+                    margin-bottom: 40px;
+                }
+
+                .button-group {
+                    gap: 24px;
+                    margin-bottom: 12px;
+
+                    .radio-wrapper,
+                    .checkbox-wrapper {
+                        height: 44px;
+                    }
+
+                    .radio-label {
+                        font-size: 15px;
+                        border-radius: 10px;
+                    }
+                }
+
+                .form-group {
+                    margin-bottom: 16px;
+
+                    input[type="text"],
+                    input[type="number"],
+                    textarea,
+                    .form-select {
+                        font-size: 16px;
+                        padding: 14px 20px;
+                        border-radius: 10px;
+                    }
+
+                    .guest-info-title,
+                    .wish-label {
+                        font-size: 18px;
+                        margin-bottom: 12px;
+                    }
+
+                    .subtitle {
+                        font-size: 16px;
+                        margin-bottom: 16px;
+                    }
+                }
+
+                .form-group.confirm,
+                .form-group.gender {
+                    margin-bottom: 16px;
+                }
+
+                .form-group.related {
+                    margin-top: 40px;
+                }
+
+                .submit-btn {
+                    width: 220px;
+                    padding: 16px;
+                    font-size: 15px;
+                    margin: 40px 0 0;
                 }
             }
         }

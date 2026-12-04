@@ -701,6 +701,34 @@
     }
   }
 
+  function initQRCode() {
+    const btn = qs("#qr-btn");
+    if (!btn) return;
+
+    btn.addEventListener("click", () => {
+      const src = btn.dataset.qr;
+      const size = Math.min(280, Math.round(window.innerWidth * 0.7));
+
+      Swal.fire({
+        // title: "Mã QR mừng cưới",
+        imageUrl: src,
+        imageWidth: size,
+        imageAlt: "QR Code",
+        html: '<p class="qr-note">Cảm ơn tình cảm của bạn dành cho<br>Denny & Ashley </p>',
+        showConfirmButton: false,
+        showCloseButton: true,
+        background: "#f8f6f2",
+        backdrop: "rgba(0,0,0,0.5)",
+        showClass: {
+          popup: "animate__animated animate__fadeInDown animate__faster",
+        },
+        customClass: {
+          popup: "qr-popup",
+        },
+      });
+    });
+  }
+
   function initAnimations() {
     const animationMap = {
       "flip": gsapFlipIn,
@@ -757,12 +785,14 @@
     initLetterAnimation();
     // loadGuest();
     initAnimations();
+
     // initSwiper();
     initMusic();
     initDresscodeAnimation();
     // initTimeline();
-    initFAQ();
+    // initFAQ();
     initRSVP();
+    initQRCode();
     // startCountdown(new Date("2026-03-06T16:00:00"));
   }
 

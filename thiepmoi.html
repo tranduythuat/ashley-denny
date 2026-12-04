@@ -15,6 +15,7 @@
   <meta property="og:image:height" content="400" />
 
   <link rel="stylesheet" href="dist/css/main.css" />
+  <link rel="stylesheet" href="assets/css/lang.css" />
 
   <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" /> -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
@@ -23,18 +24,38 @@
 </head>
 
 <body>
+  <!-- Language select popup - shown on first visit -->
+  <div id="langOverlay" class="lang-overlay">
+    <div class="lang-popup">
+      <div class="lang-popup-title">Chọn ngôn ngữ<br>
+        <i>Select Language</i>
+      </div>
+      <!-- <div class="lang-popup-subtitle">
+                  Vui lòng chọn ngôn ngữ hiển thị / Please choose your preferred language
+                </div> -->
+      <div class="lang-popup-buttons">
+        <button type="button" class="lang-btn" data-lang="vi">Tiếng Việt</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Small switcher to change language any time -->
+  <div class="top-actions">
+    <button type="button" id="langSwitcher" class="lang-switcher" aria-label="Switch language"></button>
+  </div>
+
   <div class="letter-section">
     <div class="content" id="open-card">
       <div class="group-name">
-        <div class="invite-text">
+        <!-- <div class="invite-text">
           Trân trọng kính mời
-        </div>
+        </div> -->
         <div class="guest-name">
         </div>
       </div>
       <div class="subtext">
-        Dành cho bạn, vị khách <br />
-        đặc biệt của chúng tôi
+        For you, our special guest
       </div>
       <!-- <a href="#" class="open-card" id="open-card">Mở thiệp</a> -->
     </div>
@@ -68,80 +89,73 @@
           và địa điểm
         </div>
         <div class="timeline-items">
-          <div class="schedule-item timeline date-01-07" data-animate="fade-in">
+          <div class="schedule-item" data-animate="fade-in">
             <div class="big-date">
-              <div class="day">12</div>
-              <div class="month">Tháng 09</div>
+              <div class="day">01</div>
+              <div class="month">Tháng 07</div>
+              <div class="year">2027</div>
             </div>
 
-            <div class="timeline">
-              <span class="line line1"></span>
+            <div class="timeline-detail">
               <!-- Event 1 -->
-              <div class="timeline-row main">
-                <div class="timeline-time">
-                  <div class="time">09:00</div>
-                  <div class="label">LÀM LỄ</div>
+              <div class="event-row">
+                <div class="time">
+                  <div class="hour">12:30</div>
+                  <div class="line">
+                  </div>
+                  <div class="hour"></div>
                 </div>
-                <div class="timeline-content">
-                  <h3>Lễ Gia Tiên</h3>
-                  <p>
-                    <strong>Tại tư gia</strong>: 139 Võ Thị Sáu , Phường Nam Nha Trang , Tỉnh Khánh Hòa 
-                  </p>
-                  <a href="https://maps.app.goo.gl/UnE117EsrUi8Gh3e8?g_st=iz" class="map-btn" target="_blank">Maps</a>
-                </div>
-              </div>
 
-              <!-- Event 2 -->
-              <div class="timeline-row main">
-                <div class="timeline-time">
-                  <div class="time">17:30</div>
-                  <div class="label">ĐÓN KHÁCH</div>
-                </div>
-                <div class="timeline-content">
-                  <h3>Lễ Vu Quy</h3>
+                <div class="description">
+                  <h3>Lễ Hôn Phối</h3>
                   <p>
-                    <strong>Sảnh sandhill, tầng 4 - Nhà hàng Quinter Central:</strong><br />
-                    86/4 Trần Phú, Phường Nam Nha Trang , Tỉnh Khánh Hòa 
+                    Vietnamese Martyrs Parish Catholic Church <br>
+                    6841 S 180th St, Tukwila,
                   </p>
-                  <a href="https://maps.app.goo.gl/rwt7JeiYSqjeiSCN6" class="map-btn" target="_blank">Maps</a>
+                  <a href="https://maps.app.goo.gl/Y4GQESV5pGGL5DqX7" class="map-btn" target="_blank">Maps</a>
                 </div>
               </div>
             </div>
           </div>
 
-          <div class="schedule-item timeline" data-animate="fade-in">
+          <div class="schedule-item" data-animate="fade-in">
             <div class="big-date">
               <div class="day">18</div>
               <div class="month">Tháng 09</div>
+              <div class="year">2023</div>
             </div>
 
-            <div class="timeline">
-              <span class="line line2"></span>
+            <div class="timeline-detail">
+
               <!-- Event 1 -->
-              <div class="timeline-row">
-                <div class="timeline-time">
-                  <div class="time">09:00</div>
-                  <div class="label">LÀM LỄ</div>
+              <div class="event-row">
+                <div class="time">
+                  <div class="hour">08:30</div>
+                  <div class="line">
+                  </div>
+                  <div class="hour">10:00</div>
                 </div>
-                <div class="timeline-content">
-                  <h3>Lễ Gia Tiên</h3>
+                <div class="description">
+                  <h3>Lễ Vu Quy</h3>
                   <p>
-                    <strong>Tại tư gia</strong>: Xóm 8, Thôn An Hà 1, Xã Tư Nghĩa, Tỉnh Quãng Ngãi
+                    <strong>Tư gia</strong>:251 Vashon Ave NE, Renton, WA 98059
                   </p>
-                  <a href="https://maps.app.goo.gl/pyZCmw7suc1jMLiG9?g_st=ifm" class="map-btn" target="_blank">Maps</a>
+                  <a href="https://maps.app.goo.gl/j13fmomGGwunFMdF6" class="map-btn" target="_blank">Maps</a>
                 </div>
               </div>
 
               <!-- Event 2 -->
-              <div class="timeline-row">
-                <div class="timeline-time">
-                  <div class="time">10:00</div>
-                  <div class="label">ĐÓN KHÁCH</div>
+              <div class="event-row">
+                <div class="time">
+                  <div class="hour">16:30</div>
+                  <div class="line">
+                  </div>
+                  <div class="hour">22:00</div>
                 </div>
-                <div class="timeline-content">
-                  <h3>Lễ Tân Hôn</h3>
+                <div class="description">
+                  <h3>Tiệc Cocktail & Tiệc Cưới</h3>
                   <p>
-                    <strong>Tại tư gia</strong>: Xóm 8, Thôn An Hà 1, Xã Tư Nghĩa, Tỉnh Quãng Ngãi
+                    <strong>Rock Creek Gardens</strong>: 11421 164th St E, Puyallup
                   </p>
                   <a href="https://maps.app.goo.gl/pyZCmw7suc1jMLiG9?g_st=ifm" class="map-btn" target="_blank">Maps</a>
                 </div>
@@ -172,25 +186,15 @@
             <img src="assets/images/logo.png" data-animate="flip-vertical-left" alt="" />
           </div>
           <h3 class="subtitle" data-animate="fade-down">
-            Hai con người , một hành trình
+            Chuyện của chúng mình bắt đầu vào một ngày mưa năm 2016, <br>
+            với buổi hẹn hò đầu tiên đầy những tình huống bất ngờ.
           </h3>
           <div class="subtext" data-animate="fade-in">
-            <p>Chúng mình là hai người xa lạ, <br> vô tình gặp nhau giữa cuộc đời rộng lớn.</p>
-            <p>Hai tính cách khác nhau, hai lối sống khác nhau, <br> nhưng lại tìm thấy sự đồng điệu trong tâm hồn.</p>
-          </div>
+            <p>Từ dự định đi xem phim, cả hai lại kết thúc buổi tối <br>
+              bằng một bữa ăn Thái giản dị. Chẳng ai ngờ rằng, <br>
+              một ngày không như dự tính ấy lại mở đầu cho <br>
+              hành trình hơn mười năm bên nhau.</p>
 
-          <div class="memory memory-right first">
-            <div class="memory-content" data-animate="fade-right">
-              <div class="label" data-animate="fade-in" data-animate-delay="0.1">
-                Là Thấu Hiểu
-              </div>
-              <p data-animate="fade-in" data-animate-delay="0.2">
-                Có những khác biệt khiến chúng mình phải học cách lắng nghe, nhường nhịn và trưởng thành hơn mỗi
-                ngày.<br>
-                Nhưng cũng chính những khác biệt ấy đã giúp chúng mình hoàn thiện nhau.
-              </p>
-            </div>
-            <div class="photo" data-animate="fade-left"></div>
           </div>
 
           <div class="memory memory-left">
@@ -198,24 +202,32 @@
             <div class="photo photo2" data-animate="fade-left"></div>
 
             <div class="memory-content" data-animate="fade-left">
-              <div class="label" data-animate="fade-in" data-animate-delay="0.1">
+              <!-- <div class="label" data-animate="fade-in" data-animate-delay="0.1">
                 Là Đồng Hành
-              </div>
+              </div> -->
               <p data-animate="fade-in" data-animate-delay="0.2">
-                Từ những ngày đầu bỡ ngỡ đến những năm tháng gắn bó, chúng mình luôn chọn ở lại, cùng nhau vượt qua mọi
-                vui buồn của cuộc sống.
+                Suốt những năm tháng qua, chúng mình đã cùng trưởng thành, sẻ chia những niềm vui, vượt qua những khó
+                khăn và lưu giữ
+                biết bao kỷ niệm đẹp qua những chuyến đi. Niềm hạnh phúc càng thêm trọn vẹn khi cả hai có được ngôi nhà
+                đầu tiên và đón
+                thêm bé cún Yogurt vào gia đình nhỏ.
+
               </p>
             </div>
           </div>
 
           <div class="memory memory-right">
             <div class="memory-content" data-animate="fade-right">
-              <div class="label" data-animate="fade-in" data-animate-delay="0.1">
+              <!-- <div class="label" data-animate="fade-in" data-animate-delay="0.1">
                 Là Nhà
-              </div>
+              </div> -->
               <p data-animate="fade-in" data-animate-delay="0.2">
-                Và hôm nay, chúng mình quyết định nắm tay nhau bước tiếp chặng đường dài phía trước. <br>
-                Không chỉ là người yêu, mà còn là gia đình, là nơi bình yên để trở về.
+                Nhìn lại chặng đường đã qua, chúng mình càng trân quý những điều giản dị và sự đồng hành của nhau. Giờ
+                đây, khi chuẩn bị
+                bước sang một chương mới của cuộc đời, chúng mình thật hạnh phúc khi được chia sẻ ngày trọng đại này
+                cùng gia đình, họ
+                hàng và những người thân yêu.
+
               </p>
             </div>
             <div class="photo" data-animate="fade-left"></div>
@@ -263,7 +275,7 @@
             </div>
           </div>
 
-          <div class="form-group location-group" id="location-group" data-animate="fade-in">
+          <!-- <div class="form-group location-group" id="location-group" data-animate="fade-in">
             <p class="subtitle">CHỌN ĐỊA ĐIỂM THAM DỰ</p>
             <div class="button-group">
               <div class="checkbox-wrapper">
@@ -275,7 +287,7 @@
                 <label for="location-2" class="radio-label">Lễ Tân Hôn</label>
               </div>
             </div>
-          </div>
+          </div> -->
 
           <!-- <div class="form-group guest-number fade-right">
             <label>
@@ -338,6 +350,9 @@
             </div> -->
 
           <div class="form-group" data-animate="fade-in">
+            <p class="subtitle" data-animate="fade-in">
+              BẠN DỰ ĐỊNH ĐI CÙNG VỚI BAO NHIÊU NGƯỜI?
+            </p>
             <select class="form-select" name="guest_number">
               <option value="" disabled selected>
                 BẠN DỰ ĐỊNH ĐI CÙNG VỚI BAO NHIÊU NGƯỜI?
@@ -369,14 +384,9 @@
             </div>
           </div>
 
-          <!-- <div class="form-group vegetarian" data-animate="fade-in">
-              <input
-                type="text"
-                id="vegetarian"
-                name="vegetarian"
-                placeholder="Do you prefer a vegetarian meal?"
-              />
-            </div> -->
+          <div class="form-group vegetarian" data-animate="fade-in">
+            <input type="text" id="vegetarian" name="vegetarian" placeholder="Ghi chú" />
+          </div>
 
           <!-- <div class="form-group guest-info">
               <p class="guest-info-title fade-in">
@@ -415,31 +425,73 @@
       </div>
     </section>
 
-    <!-- <section class="upload">
-        <div class="content" data-animate="fade-in">
-          <div class="hero-img">
-            <img
-              src="assets/images/couple_upload.png"
-              alt=""
-              data-animate="fade-in"
-            />
-          </div>
-          <div class="title" data-animate="fade-down">Chia sẻ khoảnh khắc</div>
-          <div class="divider" data-animate="flip-vertical-left">
-            <img src="assets/images/divider_white.png" alt="" />
-          </div>
-          <div class="subtext" data-animate="fade-in">
-            NẾU BẠN CÓ NHỮNG BỨC ẢNH ĐẸP HÔM NAY, HÃY GỬI LẠI <br />
-            CHO <span class="bold">Trâm & Thịnh</span> nhé!
-          </div>
-          <a
-            href="https://drive.google.com/drive/folders/1-HJ0aLcHp-woE5MGagy1FtDlCQRPlC_A"
-            class="upload-btn"
-            data-animate="fade-in-pulse"
-            >Nhấn vào đây!</a
-          >
+    <section class="qrcode">
+      <div class="content" data-animate="fade-in">
+        <h2 class="title" data-animate="fade-down">Hộp mừng cưới</h2>
+        <div class="divider">
+          <img src="assets/images/divider.png" data-animate="fade-in" alt="" />
         </div>
-      </section> -->
+        <p class="subtext" data-animate="fade-in">
+          SỰ HIỆN DIỆN CỦA BẠN LÀ NIỀM VUI LỚN NHẤT. <br />
+          NẾU BẠN MUỐN GỬI LỜI CHÚC PHÚC, <br />
+          HÃY QUÉT MÃ QR BÊN DƯỚI NHÉ!
+        </p>
+        <button type="button" id="qr-btn" class="qr-btn" data-qr="assets/images/qrcode.jpeg"
+          data-animate="fade-in-pulse">
+          Mở mã QR
+        </button>
+      </div>
+    </section>
+
+    <section class="upload">
+      <div class="content" data-animate="fade-in">
+        <div class="hero-img">
+          <img src="" alt="" data-animate="fade-in" />
+        </div>
+        <div class="title" data-animate="fade-down">Chia sẻ khoảnh khắc</div>
+        <div class="divider" data-animate="flip-vertical-left">
+          <img src="assets/images/divider_white.png" alt="" />
+        </div>
+        <div class="subtext" data-animate="fade-in">
+          NẾU BẠN CÓ NHỮNG BỨC ẢNH ĐẸP HÔM NAY, HÃY GỬI LẠI <br />
+          CHO <span class="bold">Denny & Ashley</span> nhé!
+        </div>
+        <a href="https://drive.google.com/drive/folders/1j4wMRk6_ZGCbs9qakh38su_3TMOWwaAi?usp=sharing"
+          class="upload-btn" data-animate="fade-in-pulse">Nhấn vào đây!</a>
+      </div>
+    </section>
+
+    <section class="timeline2">
+      <div class="content" data-animate="fade-in">
+        <div class="title">Timeline</div>
+        <div class="tree">
+          <div class="row">
+            <div class="col" style="border-top: solid 1px #393934ff;border-right: solid 1px #393934ff;"></div>
+            <div class="col"></div>
+          </div>
+          <div class="row">
+            <div class="col"></div>
+            <div class="col" style="border-top: solid 1px #393934ff;border-left: solid 1px #393934ff;"></div>
+          </div>
+        </div>
+
+        <div class="event gate">
+          <div class="time">16:00</div>
+          <div class="icon">
+            <img src="assets/images/icons/gate.png" alt="">
+          </div>
+          <div class="label">Đón khách</div>
+        </div>
+        <div class="event rings">
+          <div class="time">22:00</div>
+          <div class="icon">
+            <img src="assets/images/icons/rings.png" alt="">
+          </div>
+          <div class="label">Lễ cưới</div>
+        </div>
+      </div>
+    </section>
+
 
     <section class="dresscode">
       <div class="content" data-animate="fade-in">
@@ -448,37 +500,60 @@
         </div>
         <h2 data-animate="fade-in">Dresscode</h2>
         <div class="subtext" data-animate="fade-in">
-          CHÚNG MÌNH XIN PHÉP GỬI ĐẾN ANH/CHỊ/BẠN <br />
-          BẢNG MÀU GỢI Ý CHO NGÀY VUI NÀY.
+          Chúng mình rất mong mọi người diện trang phục thanh lịch để cùng
+          chung vui trong ngày đặc biệt này. Mọi màu sắc đều được chào đón, và chúng mình
+          xin gửi đến mọi người một vài gam màu gợi ý cho ngày vui thêm rực rỡ!
+
         </div>
         <div class="colors-grid">
           <div class="item color-box color1">
             <div class="color">
-              <img src="assets/images/white.png" alt="" />
+              <img src="assets/images/pinks.png" alt="" />
             </div>
             <div class="label">
-              Trắng
+              HỒng phấn
             </div>
           </div>
           <div class="item color-box color2">
             <div class="color">
-              <img src="assets/images/black.png" alt="" />
+              <img src="assets/images/violet.png" alt="" />
             </div>
-            <div class="label">Đen</div>
+            <div class="label">Tím nhạt</div>
           </div>
           <div class="item color-box color3">
             <div class="color">
-              <img src="assets/images/pinks.png" alt="" />
+              <img src="assets/images/blue.png" alt="" />
             </div>
             <div class="label">
-              HỒNG
+              Xanh dương xám
             </div>
           </div>
           <div class="item color-box color4">
             <div class="color">
-              <img src="assets/images/be.png" alt="" />
+              <img src="assets/images/yellow.png" alt="" />
             </div>
-            <div class="label">Kem</div>
+            <div class="label">Vàng kem</div>
+          </div>
+
+          <div class="item color-box color4">
+            <div class="color">
+              <img src="assets/images/green.png" alt="" />
+            </div>
+            <div class="label">Xanh rêu</div>
+          </div>
+
+          <div class="item color-box color4">
+            <div class="color">
+              <img src="assets/images/brown.png" alt="" />
+            </div>
+            <div class="label">Nâu đậm</div>
+          </div>
+
+          <div class="item color-box color4">
+            <div class="color">
+              <img src="assets/images/black.png" alt="" />
+            </div>
+            <div class="label">Đen</div>
           </div>
         </div>
         <div class="divider2" data-animate="flip-vertical-bottom">
@@ -564,12 +639,13 @@
     <section class="end">
       <div class="content" data-animate="fade-in">
         <p class="text-main" data-animate="fade-in">
-          CẢM ƠN BẠN ĐÃ CÓ MẶT ĐỂ CHỨNG KIẾN HÀNH TRÌNH 4 NĂM BƯỚC SANG MỘT
-          CHƯƠNG MỚI. SỰ HIỆN DIỆN CỦA BẠN ĐÃ LÀM NGÀY ĐẶC BIỆT NÀY THÊM TRỌN
-          VẸN VÀ ĐÁNG NHỚ.
+          Your presence at our wedding is the greatest gift of all! If you wish to celebrate with a gift, a contribution
+          toward
+          our future together would mean so much to us. A card box will also be available at the wedding.
         </p>
         <div class="end-text" data-animate="flip-vertical-left">
-          HẸN GẶP BẠN!
+          With love and gratitude, <br>
+          Ashley & Denny
         </div>
       </div>
     </section>
@@ -590,6 +666,8 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
   <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="assets/js/i18n.js"></script>
+
   <script src="assets/js/gsap-animations.js"></script>
   <script src="assets/js/main.js"></script>
 </body>

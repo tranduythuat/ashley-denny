@@ -1,0 +1,153 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.qrcode {
+    width: 100%;
+
+    .content {
+        width: 100%;
+        aspect-ratio: 500 / 400;
+        background-color: $secondary-color;
+        color: $text-color-01;
+        font-family: $font-gotham;
+        padding-top: 12%;
+        padding-bottom: 30%;
+
+        .title {
+            font-family: $font-PinyonScript;
+            font-size: 38px;
+            font-weight: 300;
+            margin-bottom: 4%;
+        }
+
+        .divider {
+            margin: 3% 0 5%;
+
+            img {
+                max-width: 10px;
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        .subtext {
+            font-size: 12px;
+            line-height: 1.8;
+            margin-bottom: 7%;
+        }
+
+        .qr-btn {
+            font-family: $font-gothamBold;
+            font-size: 12px;
+            line-height: 1;
+            text-transform: uppercase;
+            width: 38%;
+            padding: 3%;
+            background: $active-color;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+
+            &:hover {
+                background: rgb(41, 51, 36);
+                opacity: 0.9;
+            }
+
+            &:active {
+                transform: scale(0.98);
+            }
+        }
+    }
+
+    @media (max-width: 500px) {
+        .content {
+            .title {
+                font-size: calc((38 / 500) * 100vw);
+            }
+
+            .divider img {
+                max-width: calc((10 / 500) * 100vw);
+            }
+
+            .subtext {
+                font-size: calc((12 / 500) * 100vw);
+            }
+
+            .qr-btn {
+                font-size: calc((12 / 500) * 100vw);
+                border-radius: calc((8 / 500) * 100vw);
+            }
+        }
+    }
+
+    /* PC */
+    @include pc {
+        .content {
+            aspect-ratio: auto;
+            padding: 90px 0 100px;
+
+            .title {
+                font-size: 60px;
+                margin-bottom: 20px;
+            }
+
+            .divider {
+                margin: 16px 0 24px;
+
+                img {
+                    max-width: 14px;
+                }
+            }
+
+            .subtext {
+                font-size: 16px;
+                margin-bottom: 40px;
+            }
+
+            .qr-btn {
+                width: 220px;
+                padding: 16px;
+                font-size: 15px;
+                border-radius: 10px;
+            }
+        }
+    }
+}
+
+/* Popup hiển thị QR (SweetAlert2 render ngoài .qrcode nên đặt ở cấp global) */
+.qr-popup {
+    font-family: $font-gotham;
+    border-radius: 16px !important;
+
+    .swal2-title {
+        font-family: $font-ICIELBCOLDSTYLE;
+        font-weight: 300;
+        font-size: 32px;
+        color: $text-color-01;
+    }
+
+    .swal2-image {
+        margin: 2.5rem auto 1rem;
+        border-radius: 12px;
+        max-width: 268px;
+    }
+
+    .qr-note {
+        font-size: 13px;
+        color: $text-color-01;
+        text-transform: uppercase;
+        line-height: 1.6;
+    }
+
+    @media (max-width: 500px) {
+        .swal2-image {
+            max-width: calc((268 / 500) * 100vw);
+        }
+
+        .qr-note {
+            font-size: calc((13 / 500) * 100vw);
+        }
+    }
+}
