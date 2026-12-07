@@ -553,7 +553,7 @@ header {
 .our-story .content .memory.memory-left {
   aspect-ratio: 500/380;
   text-align: left;
-  margin-bottom: 15%;
+  margin-bottom: 20%;
 }
 .our-story .content .memory.memory-left .photo {
   max-width: 177px;
@@ -570,7 +570,7 @@ header {
   left: 0;
 }
 .our-story .content .memory.memory-left .memory-content {
-  bottom: 0%;
+  top: 66%;
   left: 39%;
   padding-right: 8%;
   text-align: justify;
@@ -586,7 +586,7 @@ header {
   background: url("") no-repeat 55% 44%/150%;
 }
 .our-story .content .memory.memory-right .memory-content {
-  bottom: 13%;
+  top: 5%;
   left: 8%;
   padding-right: 47%;
 }
@@ -713,12 +713,13 @@ header {
   }
   .our-story .content .memory.memory-left {
     margin-bottom: 15%;
-    aspect-ratio: 500/323;
+    aspect-ratio: 500/330;
   }
   .our-story .content .memory.memory-left .photo {
     max-width: clamp(277px, 45.9626556017px + 30.0829875519vw, 422px);
   }
   .our-story .content .memory.memory-left .memory-content {
+    top: 73%;
     left: 38%;
   }
   .our-story .content .memory.memory-right .photo {
@@ -825,7 +826,7 @@ header {
   margin-bottom: 5%;
 }
 .timeline .content .timeline-items .schedule-item .timeline-detail .event-row .time {
-  width: 25%;
+  width: 30%;
   height: 110px;
   display: flex;
   flex-direction: column;
@@ -869,7 +870,7 @@ header {
   background-color: black;
 }
 .timeline .content .timeline-items .schedule-item .timeline-detail .event-row .description {
-  width: 75%;
+  width: 70%;
   text-align: left;
   padding-left: 5%;
   margin-bottom: auto;

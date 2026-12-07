@@ -113,7 +113,7 @@
             &.memory-left {
                 aspect-ratio: 500 / 380;
                 text-align: left;
-                margin-bottom: 15%;
+                margin-bottom: 20%;
 
                 .photo {
                     max-width: 177px;
@@ -133,7 +133,7 @@
                 }
 
                 .memory-content {
-                    bottom: 0%;
+                    top: 66%;
                     left: 39%;
                     padding-right: 8%;
                     text-align: justify;
@@ -152,7 +152,7 @@
                 }
 
                 .memory-content {
-                    bottom: 13%;
+                    top: 5%;
                     left: 8%;
                     padding-right: 47%;
 
@@ -334,7 +334,7 @@
 
                 &.memory-left {
                     margin-bottom: 15%;
-                    aspect-ratio: 500 / 323;
+                    aspect-ratio: 500 / 330;
 
                     .photo {
                         max-width: fluid-size(277px, 422px, 768px, 1250px);
@@ -343,6 +343,7 @@
                     }
 
                     .memory-content {
+                        top: 73%;
                         left: 38%;
                     }
                 }
