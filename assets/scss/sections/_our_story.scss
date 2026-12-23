@@ -265,7 +265,7 @@
     /* PC: bỏ bố cục absolute, chuyển sang flex (ảnh + chữ nằm cạnh nhau) */
     @include pc {
         &::before {
-            background-size: 100%;
+            // background-size: 100%;
             // background-position: bottom;
         }
 

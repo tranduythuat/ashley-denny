@@ -34,7 +34,8 @@
             .label {
                 position: absolute;
                 top: -9%;
-                left: 19%;
+                left: 50%;
+                transform: translateX(-50%);
                 max-width: 160px;
             }
         }
@@ -95,8 +96,14 @@
         .content {
             .hero-img {
                 max-width: calc((254 / 500) * 100vw);
+                border-top: calc((10 / 500) * 100vw) solid #eeede8ff;
+                border-left: calc((10 / 500) * 100vw) solid #eeede8ff;
+                border-right: calc((10 / 500) * 100vw) solid #eeede8ff;
+                border-bottom: calc((40 / 500) * 100vw) solid #eeede8ff;
 
-                img {}
+                .label {
+                    max-width: calc((160 / 500) * 100vw);
+                }
             }
 
             .title {
@@ -129,8 +136,14 @@
 
             .hero-img {
                 max-width: fluid-size(354px, 554px, 768px, 1250px);
+                border-top: calc((10 / 500) * 100vw) solid #eeede8ff;
+                border-left: calc((10 / 500) * 100vw) solid #eeede8ff;
+                border-right: calc((10 / 500) * 100vw) solid #eeede8ff;
+                border-bottom: calc((40 / 500) * 100vw) solid #eeede8ff;
 
-                img {}
+                .label {
+                    max-width: fluid-size(200px, 260px, 768px, 1250px);
+                }
             }
 
             .title {

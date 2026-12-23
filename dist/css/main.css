@@ -660,9 +660,6 @@ header {
   /* PC: bỏ bố cục absolute, chuyển sang flex (ảnh + chữ nằm cạnh nhau) */
 }
 @media (min-width: 768px) {
-  .our-story::before {
-    background-size: 100%;
-  }
   .our-story .content {
     aspect-ratio: auto;
     padding-bottom: 20%;
@@ -1334,7 +1331,8 @@ header {
 .upload .content .hero-img .label {
   position: absolute;
   top: -9%;
-  left: 19%;
+  left: 50%;
+  transform: translateX(-50%);
   max-width: 160px;
 }
 .upload .content .title {
@@ -1384,6 +1382,13 @@ header {
 @media (max-width: 500px) {
   .upload .content .hero-img {
     max-width: 50.8vw;
+    border-top: 2vw solid #eeede8;
+    border-left: 2vw solid #eeede8;
+    border-right: 2vw solid #eeede8;
+    border-bottom: 8vw solid #eeede8;
+  }
+  .upload .content .hero-img .label {
+    max-width: 32vw;
   }
   .upload .content .title {
     font-size: 8.4vw;
@@ -1408,6 +1413,13 @@ header {
   }
   .upload .content .hero-img {
     max-width: clamp(354px, 35.3278008299px + 41.4937759336vw, 554px);
+    border-top: 2vw solid #eeede8;
+    border-left: 2vw solid #eeede8;
+    border-right: 2vw solid #eeede8;
+    border-bottom: 8vw solid #eeede8;
+  }
+  .upload .content .hero-img .label {
+    max-width: clamp(200px, 104.398340249px + 12.4481327801vw, 260px);
   }
   .upload .content .title {
     font-size: clamp(42px, 13.3195020747px + 3.734439834vw, 60px);
