@@ -27,7 +27,7 @@
             .row {
                 width: 100%;
                 display: flex;
-                aspect-ratio: 10 / 7;
+                aspect-ratio: 10 / 6;
 
                 .col {
                     flex: 1;
@@ -40,13 +40,15 @@
             position: absolute;
             @include flex-center;
             flex-direction: column;
-
+            max-width: 140px;
+            width: 100%;
 
             .icon {
                 width: 100%;
                 max-width: 40px;
                 aspect-ratio: 1;
                 @include flex-center;
+                margin: 2% 0;
 
                 img {
                     width: 100%;
@@ -59,19 +61,49 @@
                 font-size: 12px;
             }
 
+            &.vuquy {
+                left: 19%;
+                top: 22%;
+            }
+
             &.gate {
-                left: 27%;
-                top: 41%;
+                left: 53%;
+                top: 32%;
             }
 
             &.rings {
-                left: 61%;
-                top: 61%;
+                left: 20%;
+                top: 42%;
 
                 .icon {
                     aspect-ratio: 10 / 7;
                     max-width: 50px;
                 }
+            }
+
+            &.cocktail {
+                left: 52%;
+                top: 51%;
+            }
+
+            &.welcome {
+                left: 20%;
+                top: 61%;
+            }
+
+            &.dinner {
+                left: 52%;
+                top: 71%;
+            }
+
+            &.dancing {
+                left: 20%;
+                top: 81%;
+            }
+
+            &.again {
+                left: 37%;
+                top: 94%;
             }
         }
 
@@ -85,6 +117,8 @@
             }
 
             .event {
+                max-width: calc((140 / 500) * 100vw);
+
                 .icon {
                     max-width: calc((40 / 500) * 100vw);
                 }
@@ -112,17 +146,19 @@
             }
 
             .tree {
-                max-width: fluid-size(130px, 200px, 768px, 1250px);
+                max-width: fluid-size(130px, 220px, 768px, 1250px);
             }
 
             .event {
+                max-width: fluid-size(230px, 320px, 768px, 1250px);
+
                 .icon {
-                    max-width: fluid-size(70px, 100px, 768px, 1250px);
+                    max-width: fluid-size(60px, 80px, 768px, 1250px);
                 }
 
                 .time,
                 .label {
-                    font-size: fluid-size(20px, 28px, 768px, 1250px);
+                    font-size: fluid-size(20px, 26px, 768px, 1250px);
                 }
 
                 &.rings {

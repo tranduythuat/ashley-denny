@@ -47,7 +47,7 @@
                     .month {
                         font-family: $font-gothamBold;
                         text-transform: uppercase;
-                        font-size: 24px;
+                        font-size: 21px;
                         line-height: 1;
                     }
 
@@ -117,9 +117,7 @@
                                     border-radius: 50%;
                                     background-color: black;
                                 }
-
                             }
-
                         }
 
                         .description {
@@ -181,7 +179,7 @@
                         }
 
                         .month {
-                            font-size: calc((24 / 500) * 100vw);
+                            font-size: calc((21 / 500) * 100vw);
                         }
 
                         .year {
@@ -330,13 +328,13 @@
             width: 100%;
 
             &.gallery-1 {
-                background: url('') no-repeat 100% 68% / 100%;
+                background: url('../../assets/images/couple/couple_01.jpg') no-repeat 80% 95% / 120%;
                 max-width: 308px;
                 background-color: #b4b3a8ff;
             }
 
             &.gallery-2 {
-                background: url('') no-repeat center / cover;
+                background: url('../../assets/images/couple/couple_02.jpg') no-repeat 80% 95% / 110%;
                 max-width: 182px;
                 background-color: #b4b3a8ff;
             }

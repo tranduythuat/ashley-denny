@@ -11,10 +11,10 @@
         // background: url('../../assets/images/base_bg.png') no-repeat center / cover;
         padding-bottom: 17%;
         color: $title-color;
-        background-color: $secondary-color;
+        // background-color: $secondary-color;
 
         .logo {
-            margin: 6% 0 2%;
+            margin: 15% 0 2%;
 
             img {
                 max-width: 35px;
@@ -40,7 +40,7 @@
             display: flex;
             justify-content: center;
             margin: 0 auto;
-            width: 70%;
+            width: 90%;
             margin-top: 5%;
 
             .item {
@@ -118,13 +118,11 @@
     @include pc {
         .content {
             aspect-ratio: auto;
-            padding: 90px 0 100px;
 
             .logo {
-                margin: 0 0 20px;
 
                 img {
-                    max-width: 54px;
+                    max-width: fluid-size(54px, 60px, 768px, 1250px);
                 }
             }
 

@@ -347,7 +347,6 @@ header {
 }
 .hero .content {
   aspect-ratio: 500/891;
-  background-color: rgb(46, 46, 46);
   width: 100%;
   display: flex;
   justify-content: center;
@@ -391,7 +390,7 @@ header {
   width: 100%;
   aspect-ratio: 192/277;
   border-radius: 50%;
-  background: url("") no-repeat 54% 71%/446%;
+  background: url("../../assets/images/couple/hero.jpg") no-repeat 50% 42%/140%;
 }
 .hero .content .forever {
   font-size: 24px;
@@ -401,8 +400,8 @@ header {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("") no-repeat 60% 89%/300%;
-  filter: blur(13px) brightness(0.7);
+  background: url("../../assets/images/couple/hero.jpg") no-repeat 59% 260%/130%;
+  filter: blur(7px) brightness(0.7);
   transform: scale(1.1);
   /* tránh viền trắng khi blur */
   z-index: 0;
@@ -464,13 +463,12 @@ header {
   overflow: hidden;
 }
 .our-story .content {
-  aspect-ratio: 500/1626;
+  aspect-ratio: 500/1500;
   width: 100%;
   display: flex;
   justify-content: flex-start;
   align-items: center;
   flex-direction: column;
-  background-color: rgb(46, 46, 46);
   z-index: 1;
 }
 .our-story .content .couple-hero {
@@ -482,7 +480,7 @@ header {
   border-radius: 10px;
 }
 .our-story .content .couple-hero .image {
-  background: url("") no-repeat 73% 100%/cover;
+  background: url("../../assets/images/couple/couple_03.jpg") no-repeat 73% 100%/110%;
   max-width: 98%;
   width: 100%;
   aspect-ratio: 394/455;
@@ -560,12 +558,12 @@ header {
   aspect-ratio: 164/218;
 }
 .our-story .content .memory.memory-left .photo.photo1 {
-  background: url("") no-repeat center/cover;
+  background: url("../../assets/images/couple/couple_04.jpg") no-repeat center/cover;
   top: 0;
   left: 28%;
 }
 .our-story .content .memory.memory-left .photo.photo2 {
-  background: url("") no-repeat center/cover;
+  background: url("../../assets/images/couple/couple_05.jpg") no-repeat center/cover;
   bottom: 10%;
   left: 0;
 }
@@ -573,7 +571,7 @@ header {
   top: 66%;
   left: 39%;
   padding-right: 8%;
-  text-align: justify;
+  text-align: left;
 }
 .our-story .content .memory.memory-right {
   aspect-ratio: 500/168;
@@ -583,7 +581,7 @@ header {
   max-width: 215px;
   aspect-ratio: 215/168;
   right: 0;
-  background: url("") no-repeat 55% 44%/150%;
+  background: url("../../assets/images/couple/couple_06.jpg") no-repeat 55% 75%/105%;
 }
 .our-story .content .memory.memory-right .memory-content {
   top: 5%;
@@ -591,8 +589,7 @@ header {
   padding-right: 47%;
 }
 .our-story .content .memory.memory-right .memory-content p {
-  text-align: justify !important;
-  text-align-last: right;
+  text-align: right;
 }
 .our-story .content .memory.memory-right.first {
   aspect-ratio: 500/260;
@@ -609,15 +606,15 @@ header {
   padding-right: 40%;
 }
 .our-story .content .memory.memory-right.first .memory-content p {
-  text-align: justify !important;
+  text-align: right;
   text-align-last: right;
 }
 .our-story::before {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/linh-thien/04.jpg") no-repeat bottom/200%;
-  filter: blur(13px) brightness(0.8);
+  background: url("../../assets/images/couple/lovestory_bg.jpg") no-repeat 80% 92%/160%;
+  filter: blur(7px) brightness(0.8);
   transform: scale(1.1);
   /* tránh viền trắng khi blur */
   z-index: 1;
@@ -739,7 +736,7 @@ header {
 .couple-photo02 .content {
   width: 100%;
   aspect-ratio: 500/300;
-  background: url("") no-repeat 100% 40%/100%;
+  background: url("../../assets/images/couple/couple_07.jpg") no-repeat 25% 92%/120%;
   background-color: rgb(81, 75, 58);
   display: flex;
   justify-content: center;
@@ -747,7 +744,7 @@ header {
 }
 .couple-photo02 .content .logo {
   max-width: 57px;
-  margin-top: 10%;
+  margin-top: 24%;
 }
 @media (max-width: 500px) {
   .couple-photo02 .content .logo {
@@ -804,7 +801,7 @@ header {
 .timeline .content .timeline-items .schedule-item .big-date .month {
   font-family: "SVN-gothamBold", sans-serif;
   text-transform: uppercase;
-  font-size: 24px;
+  font-size: 21px;
   line-height: 1;
 }
 .timeline .content .timeline-items .schedule-item .big-date .year {
@@ -914,7 +911,7 @@ header {
     font-size: 14.8vw;
   }
   .timeline .content .timeline-items .schedule-item .big-date .month {
-    font-size: 4.8vw;
+    font-size: 4.2vw;
   }
   .timeline .content .timeline-items .schedule-item .big-date .year {
     font-size: 5.6vw;
@@ -1021,12 +1018,12 @@ header {
   width: 100%;
 }
 .gallery .content .gallery.gallery-1 {
-  background: url("") no-repeat 100% 68%/100%;
+  background: url("../../assets/images/couple/couple_01.jpg") no-repeat 80% 95%/120%;
   max-width: 308px;
   background-color: #b4b3a8;
 }
 .gallery .content .gallery.gallery-2 {
-  background: url("") no-repeat center/cover;
+  background: url("../../assets/images/couple/couple_02.jpg") no-repeat 80% 95%/110%;
   max-width: 182px;
   background-color: #b4b3a8;
 }
@@ -1074,7 +1071,7 @@ header {
 .timeline2 .content .tree .row {
   width: 100%;
   display: flex;
-  aspect-ratio: 10/7;
+  aspect-ratio: 10/6;
 }
 .timeline2 .content .tree .row .col {
   flex: 1;
@@ -1085,6 +1082,8 @@ header {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  max-width: 140px;
+  width: 100%;
 }
 .timeline2 .content .event .icon {
   width: 100%;
@@ -1093,6 +1092,7 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin: 2% 0;
 }
 .timeline2 .content .event .icon img {
   width: 100%;
@@ -1102,17 +1102,41 @@ header {
 .timeline2 .content .event .label {
   font-size: 12px;
 }
+.timeline2 .content .event.vuquy {
+  left: 19%;
+  top: 22%;
+}
 .timeline2 .content .event.gate {
-  left: 27%;
-  top: 41%;
+  left: 53%;
+  top: 32%;
 }
 .timeline2 .content .event.rings {
-  left: 61%;
-  top: 61%;
+  left: 20%;
+  top: 42%;
 }
 .timeline2 .content .event.rings .icon {
   aspect-ratio: 10/7;
   max-width: 50px;
+}
+.timeline2 .content .event.cocktail {
+  left: 52%;
+  top: 51%;
+}
+.timeline2 .content .event.welcome {
+  left: 20%;
+  top: 61%;
+}
+.timeline2 .content .event.dinner {
+  left: 52%;
+  top: 71%;
+}
+.timeline2 .content .event.dancing {
+  left: 20%;
+  top: 81%;
+}
+.timeline2 .content .event.again {
+  left: 37%;
+  top: 94%;
 }
 @media (max-width: 500px) {
   .timeline2 .content .title {
@@ -1120,6 +1144,9 @@ header {
   }
   .timeline2 .content .tree {
     max-width: 20vw;
+  }
+  .timeline2 .content .event {
+    max-width: 28vw;
   }
   .timeline2 .content .event .icon {
     max-width: 8vw;
@@ -1137,14 +1164,17 @@ header {
     font-size: clamp(50px, 27.6929460581px + 2.9045643154vw, 64px);
   }
   .timeline2 .content .tree {
-    max-width: clamp(130px, 18.4647302905px + 14.5228215768vw, 200px);
+    max-width: clamp(130px, -13.4024896266px + 18.6721991701vw, 220px);
+  }
+  .timeline2 .content .event {
+    max-width: clamp(230px, 86.5975103734px + 18.6721991701vw, 320px);
   }
   .timeline2 .content .event .icon {
-    max-width: clamp(70px, 22.1991701245px + 6.22406639vw, 100px);
+    max-width: clamp(60px, 28.132780083px + 4.1493775934vw, 80px);
   }
   .timeline2 .content .event .time,
   .timeline2 .content .event .label {
-    font-size: clamp(20px, 7.2531120332px + 1.6597510373vw, 28px);
+    font-size: clamp(20px, 10.4398340249px + 1.244813278vw, 26px);
   }
   .timeline2 .content .event.rings .icon {
     max-width: clamp(80px, 32.1991701245px + 6.22406639vw, 110px);
@@ -1160,10 +1190,9 @@ header {
   perspective: 1000px;
   padding-bottom: 17%;
   color: #393934;
-  background-color: #f1ece8;
 }
 .dresscode .content .logo {
-  margin: 6% 0 2%;
+  margin: 15% 0 2%;
 }
 .dresscode .content .logo img {
   max-width: 35px;
@@ -1185,7 +1214,7 @@ header {
   display: flex;
   justify-content: center;
   margin: 0 auto;
-  width: 70%;
+  width: 90%;
   margin-top: 5%;
 }
 .dresscode .content .colors-grid .item {
@@ -1239,13 +1268,9 @@ header {
 @media (min-width: 768px) {
   .dresscode .content {
     aspect-ratio: auto;
-    padding: 90px 0 100px;
-  }
-  .dresscode .content .logo {
-    margin: 0 0 20px;
   }
   .dresscode .content .logo img {
-    max-width: 54px;
+    max-width: clamp(54px, 44.4398340249px + 1.244813278vw, 60px);
   }
   .dresscode .content h2 {
     font-size: 64px;
@@ -1285,7 +1310,7 @@ header {
   padding: 10% 0;
   width: 100%;
   aspect-ratio: 500/625;
-  background: url("") no-repeat center/cover;
+  background: url("../../assets/images/couple/upload_bg.jpg") no-repeat center/cover;
   background-color: rgb(47, 40, 22);
   perspective: 1000px;
   color: #f1ece8;
@@ -1293,14 +1318,24 @@ header {
   padding-top: 70%;
 }
 .upload .content .hero-img {
+  border-top: 10px solid #eeede8;
+  border-left: 10px solid #eeede8;
+  border-right: 10px solid #eeede8;
+  border-bottom: 40px solid #eeede8;
   max-width: 254px;
+  width: 100%;
   position: absolute;
   top: -10%;
   left: 50%;
   transform: translateX(-50%);
   aspect-ratio: 5/7;
-  background-color: rgb(226, 223, 215);
-  width: 100%;
+  background: url("../../assets/images/couple/couple_08.jpg") no-repeat 39% 68%/130%;
+}
+.upload .content .hero-img .label {
+  position: absolute;
+  top: -9%;
+  left: 19%;
+  max-width: 160px;
 }
 .upload .content .title {
   font-family: "PinyonScript", sans-serif;
@@ -1847,13 +1882,10 @@ header {
 .end .content {
   width: 100%;
   aspect-ratio: 500/751;
-  background: linear-gradient(to bottom, #f1ece8, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url("") no-repeat center/cover;
-  background-repeat: no-repeat;
-  background-size: contain;
-  background-color: rgb(46, 46, 46);
-  background-position: bottom;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6549019608), rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url("../../assets/images/couple/end.jpg") no-repeat 50% 100%/120%;
   font-family: "SVN-GothamBook", sans-serif;
-  color: #393934;
+  color: #efede6;
+  overflow: hidden;
 }
 .end .content .text-main {
   font-size: 12px;

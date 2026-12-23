@@ -9,7 +9,7 @@
         padding: 10% 0;
         width: 100%;
         aspect-ratio: 500 / 625;
-        background: url('') no-repeat center / cover;
+        background: url('../../assets/images/couple/upload_bg.jpg') no-repeat center / cover;
         background-color: rgb(47, 40, 22);
         perspective: 1000px;
         color: $secondary-color;
@@ -17,16 +17,26 @@
         padding-top: 70%;
 
         .hero-img {
+            border-top: 10px solid #eeede8ff;
+            border-left: 10px solid #eeede8ff;
+            border-right: 10px solid #eeede8ff;
+            border-bottom: 40px solid #eeede8ff;
             max-width: 254px;
+            width: 100%;
             position: absolute;
             top: -10%;
             left: 50%;
             transform: translateX(-50%);
             aspect-ratio: 5 / 7;
-            background-color: rgb(226, 223, 215);
-            width: 100%;
+            // background-color: rgb(226, 223, 215);
+            background: url('../../assets/images/couple/couple_08.jpg') no-repeat 39% 68% / 130%;
 
-            img {}
+            .label {
+                position: absolute;
+                top: -9%;
+                left: 19%;
+                max-width: 160px;
+            }
         }
 
         .title {

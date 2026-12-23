@@ -7,7 +7,7 @@
     overflow: hidden;
 
     .content {
-        aspect-ratio: 500 / 1626;
+        aspect-ratio: 500 / 1500;
         // background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/tram-thinh/bg_blur.jpg') no-repeat bottom / 100%;
         width: 100%;
         display: flex;
@@ -15,7 +15,7 @@
         align-items: center;
         flex-direction: column;
         // font-family: $font-1FTV-VIP-Qerginas;
-        background-color: rgb(46, 46, 46);
+        // background-color: rgb(46, 46, 46);
         z-index: 1;
 
         .couple-hero {
@@ -27,7 +27,7 @@
             border-radius: 10px;
 
             .image {
-                background: url('') no-repeat 73% 100% / cover;
+                background: url('../../assets/images/couple/couple_03.jpg') no-repeat 73% 100% / 110%;
                 max-width: 98%;
                 width: 100%;
                 aspect-ratio: 394 / 455;
@@ -120,13 +120,13 @@
                     aspect-ratio: 164 / 218;
 
                     &.photo1 {
-                        background: url('') no-repeat center / cover;
+                        background: url('../../assets/images/couple/couple_04.jpg') no-repeat center / cover;
                         top: 0;
                         left: 28%;
                     }
 
                     &.photo2 {
-                        background: url('') no-repeat center / cover;
+                        background: url('../../assets/images/couple/couple_05.jpg') no-repeat center / cover;
                         bottom: 10%;
                         left: 0;
                     }
@@ -136,7 +136,7 @@
                     top: 66%;
                     left: 39%;
                     padding-right: 8%;
-                    text-align: justify;
+                    text-align: left;
                 }
             }
 
@@ -148,7 +148,7 @@
                     max-width: 215px;
                     aspect-ratio: 215 / 168;
                     right: 0;
-                    background: url('') no-repeat 55% 44% / 150%;
+                    background: url('../../assets/images/couple/couple_06.jpg') no-repeat 55% 75% / 105%;
                 }
 
                 .memory-content {
@@ -157,8 +157,7 @@
                     padding-right: 47%;
 
                     p {
-                        text-align: justify !important;
-                        text-align-last: right;
+                        text-align: right;
                     }
                 }
 
@@ -178,7 +177,7 @@
                         padding-right: 40%;
 
                         p {
-                            text-align: justify !important;
+                            text-align: right;
                             text-align-last: right;
                         }
                     }
@@ -192,8 +191,8 @@
         content: "";
         position: absolute;
         inset: 0;
-        background: url('https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/linh-thien/04.jpg') no-repeat bottom / 200%;
-        filter: blur(13px) brightness(0.8);
+        background: url('../../assets/images/couple/lovestory_bg.jpg') no-repeat 80% 92% / 160%;
+        filter: blur(7px) brightness(0.8);
         transform: scale(1.1);
         /* tránh viền trắng khi blur */
         z-index: 1;
@@ -381,7 +380,7 @@
     .content {
         width: 100%;
         aspect-ratio: 500 / 300;
-        background: url('') no-repeat 100% 40% / 100%;
+        background: url('../../assets/images/couple/couple_07.jpg') no-repeat 25% 92% / 120%;
         background-color: rgb(81, 75, 58);
         display: flex;
         justify-content: center;
@@ -389,7 +388,7 @@
 
         .logo {
             max-width: 57px;
-            margin-top: 10%;
+            margin-top: 24%;
         }
 
         @media (max-width: 500px) {

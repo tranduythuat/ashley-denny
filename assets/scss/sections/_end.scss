@@ -7,16 +7,16 @@
     .content {
         width: 100%;
         aspect-ratio: 500 / 751;
-        background: linear-gradient(to bottom,
-                $secondary-color,
+        background:
+            linear-gradient(to bottom,
+                #000000a7,
                 rgba(0, 0, 0, 0),
-                rgba(0, 0, 0, 0)), url('') no-repeat center / cover;
-        background-repeat: no-repeat;
-        background-size: contain;
-        background-color: rgb(46, 46, 46);
-        background-position: bottom;
+                rgba(0, 0, 0, 0)),
+            url('../../assets/images/couple/end.jpg') no-repeat 50% 100% / 120%;
+        // background-color: rgb(46, 46, 46);
         font-family: $font-gotham;
-        color: $text-color-01;
+        color: $text-color;
+        overflow: hidden;
 
         .text-main {
             font-size: 12px;
