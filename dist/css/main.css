@@ -1921,6 +1921,10 @@ header {
   }
 }
 @media (min-width: 768px) {
+  .end .content {
+    aspect-ratio: 500/430;
+    background-size: 100%;
+  }
   .end .content .text-main {
     font-size: clamp(14px, 7.6265560166px + 0.8298755187vw, 18px);
   }

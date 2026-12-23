@@ -48,6 +48,8 @@
 
     @include pc {
         .content {
+            aspect-ratio: 500 / 430;
+            background-size: 100%;
 
             .text-main {
                 font-size: fluid-size(14px, 18px, 768px, 1250px);
