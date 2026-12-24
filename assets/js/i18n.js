@@ -18,8 +18,13 @@
       forever: "Always and forever",
       eventHeading: "Thời gian<br />và địa điểm",
       july: "Tháng 07",
-      september: "Tháng 09",
+      september: "Tháng 07",
       eventHour: "00:30",
+      eventHourFrom01: "09:00",
+      eventHourTo01: "10:30",
+      eventHourFrom02: "16:00",
+      eventHourTo02: "22:00",
+
       ceremony: "Lễ Hôn Phối",
       vuQuy: "Lễ Vu Quy",
       cocktail: "Tiệc Cocktail & Tiệc Cưới",
@@ -67,7 +72,7 @@
       dancing: "Giao Lưu <br> & Chung Vui",
       again: "Kết Thúc Tiệc Cưới",
 
-      dresscodeText: "Chúng mình rất mong mọi người diện trang phục thanh lịch để cùng chung vui trong ngày đặc biệt này. Mọi màu sắc đều được chào đón, và chúng mình xin gửi đến mọi người một vài gam màu gợi ý cho ngày vui thêm rực rỡ!",
+      dresscodeText: `Để hòa cùng không gian tiệc cưới giữa khu vườn,<br> kính mời quý khách lựa chọn trang phục thanh lịch và <br> trang trọng. Quý cô có thể lựa chọn đầm dài, quý ông <br> trong những bộ vest lịch lãm. <br> Vì hôn lễ được tổ chức ngoài trời, quý khách nên lựa chọn <br> giày phù hợp để thuận tiện di chuyển trong khu vườn. <br> Quý khách có thể tham khảo bảng màu gợi ý bên dưới.<br> Xin vui lòng dành riêng sắc trắng và trắng ngà cho cô dâu.`,
       blush: "Hồng phấn",
       lightPurple: "Tím nhạt",
       blueGray: "Xanh dương",
@@ -75,8 +80,12 @@
       moss: "Xanh ô liu",
       darkBrown: "Nâu",
       black: "Đen",
-      closing: "Sự hiện diện của bạn tại đám cưới là món quà lớn nhất dành cho chúng mình! Nếu bạn muốn chung vui bằng một món quà, sự đóng góp cho tương lai của chúng mình sẽ rất ý nghĩa. Hộp mừng cưới cũng sẽ được đặt tại hôn lễ.",
-      signoff: "Với tất cả yêu thương và biết ơn, <br>Ashley & Denny"
+      closing: `
+        Sự hiện diện và những lời chúc phúc của quý vị chính là món quà quý giá nhất đối với chúng mình. Quý vị có thể
+        gửi tiền mừng qua mã bên dưới hoặc gửi phong bì tại thùng mừng cưới trong ngày cưới. <br>
+        Chúng mình chân thành cảm ơn tình cảm và sự yêu thương của quý vị. 
+      `,
+      signoff: "Với yêu thương và lòng biết ơn, <br> Phương & Denny"
     },
     en: {
       popupTitle: "Select Language<br><i>Chọn ngôn ngữ</i>",
@@ -85,11 +94,11 @@
       forever: "Always and forever",
       eventHeading: "Time<br />and place",
       july: "July",
-      september: "September",
+      september: "July",
       eventHour: "12:30 AM",
-      eventHourFrom01: "08:30 AM",
-      eventHourTo01: "10:00 AM",
-      eventHourFrom02: "04:30 PM",
+      eventHourFrom01: "09:00 AM",
+      eventHourTo01: "10:30 AM",
+      eventHourFrom02: "04:00 PM",
       eventHourTo02: "10:00 PM",
       ceremony: "Wedding Ceremony",
       vuQuy: "Vu Quy Ceremony",
@@ -138,7 +147,9 @@
       dancing: "Dancing",
       again: "Until We Meet Again",
 
-      dresscodeText: "We invite our guests to dress in elegant garden formal attire. Floor-length gowns and tailored suits are encouraged. All colors are welcome, with a thoughtfully curated palette below for inspiration.",
+      dresscodeText: `We invite our guests to dress in garden formal attire. <br> Ladies are encouraged to wear midi or floor-length <br>
+          dresses, while gentlemen are encouraged to wear suits <br> with dress shirts and ties. <br >
+        As our ceremony will take place outdoors, we recommend <br> block heels, wedges, or dressy flats for your comfort.`,
       blush: "Soft pink",
       lightPurple: "Lilac",
       blueGray: "Dusty Blue",
@@ -146,7 +157,9 @@
       moss: "Olive Green",
       darkBrown: "Espresso Brown",
       black: "Black",
-      closing: "Your presence at our wedding is the greatest gift of all! If you wish to celebrate with a gift, a contribution toward our future together would mean so much to us. A card box will also be available at the wedding.",
+      closing: `
+        Your presence at our wedding is the greatest gift of all! If you wish to celebrate with a gift, a contribution toward our future together would mean so much to us. A card box will also be available at the wedding. 
+      `,
       signoff: "With love and gratitude, <br>Ashley & Denny"
     }
   };

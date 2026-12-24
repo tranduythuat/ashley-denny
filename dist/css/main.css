@@ -1100,15 +1100,15 @@ header {
   font-size: 12px;
 }
 .timeline2 .content .event.vuquy {
-  left: 19%;
+  left: 18%;
   top: 22%;
 }
 .timeline2 .content .event.gate {
-  left: 53%;
+  left: 54%;
   top: 32%;
 }
 .timeline2 .content .event.rings {
-  left: 20%;
+  left: 19%;
   top: 42%;
 }
 .timeline2 .content .event.rings .icon {
@@ -1116,19 +1116,19 @@ header {
   max-width: 50px;
 }
 .timeline2 .content .event.cocktail {
-  left: 52%;
+  left: 53%;
   top: 51%;
 }
 .timeline2 .content .event.welcome {
-  left: 20%;
+  left: 19%;
   top: 61%;
 }
 .timeline2 .content .event.dinner {
-  left: 52%;
+  left: 53%;
   top: 71%;
 }
 .timeline2 .content .event.dancing {
-  left: 20%;
+  left: 19%;
   top: 81%;
 }
 .timeline2 .content .event.again {
@@ -1205,7 +1205,7 @@ header {
   text-transform: uppercase;
   font-family: "SVN-GothamBook", sans-serif;
   line-height: 1.8;
-  padding: 0 5%;
+  padding: 0 6%;
 }
 .dresscode .content .colors-grid {
   display: flex;
@@ -1790,6 +1790,8 @@ header {
   font-size: 12px;
   line-height: 1.8;
   margin-bottom: 7%;
+  text-transform: uppercase;
+  padding: 0 8%;
 }
 .qrcode .content .qr-btn {
   font-family: "SVN-gothamBold", sans-serif;
